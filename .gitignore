@@ -1,0 +1,6 @@
+/target
+.env
+/data
+Cargo.lock
+
+/graphiti_service/__pycache__

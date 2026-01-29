@@ -1,0 +1,78 @@
+services:
+  neo4j:
+    image: neo4j:5.26-community
+    container_name: purira_neo4j
+    ports:
+      - "7474:7474"  # HTTP UI
+      - "7687:7687"  # Bolt protocol
+    environment:
+      - NEO4J_AUTH=neo4j/${NEO4J_PASSWORD}
+      - NEO4J_PLUGINS=["apoc"]
+      - NEO4J_dbms_security_procedures_unrestricted=apoc.*
+      - NEO4J_apoc_export_file_enabled=true
+      - NEO4J_apoc_import_file_enabled=true
+    volumes:
+      - ${DATA_ROOT}/neo4j/data:/data
+      - ${DATA_ROOT}/neo4j/logs:/logs
+    healthcheck:
+      test: ["CMD", "cypher-shell", "-u", "neo4j", "-p", "${NEO4J_PASSWORD}", "RETURN 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+    networks:
+      - purira-network
+
+  graphiti-service:
+    build:
+      context: ./graphiti_service
+      dockerfile: Dockerfile
+    container_name: purira_graphiti
+    ports:
+      - "8000:8000"
+    environment:
+      - NEO4J_URI=bolt://neo4j:7687
+      - NEO4J_USER=${NEO4J_USER}
+      - NEO4J_PASSWORD=${NEO4J_PASSWORD}
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - SEMAPHORE_LIMIT=10
+    depends_on:
+      neo4j:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+    volumes:
+      - ./graphiti_service:/app
+    networks:
+      - purira-network
+
+  purira-server:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: purira_server
+    ports:
+      - "3000:3000"
+    environment:
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - SERVER_API_KEY=${SERVER_API_KEY}
+      - USER_NAME=${USER_NAME}
+      - ASSISTANT_NAME=${ASSISTANT_NAME}
+      - PORT=3000
+      - DATA_ROOT=/app/data
+      - GRAPHITI_SERVICE_URL=http://graphiti-service:8000
+      - RUST_LOG=info,purira_server=debug
+    volumes:
+      - ${DATA_ROOT}:/app/data
+    depends_on:
+      graphiti-service:
+        condition: service_healthy
+    restart: unless-stopped
+    networks:
+      - purira-network
+
+networks:
+  purira-network:
+    driver: bridge

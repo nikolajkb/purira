@@ -1,0 +1,7 @@
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+# Note: group_id filtering in search is documented but not yet available in stable releases
+# Using latest stable version for now
+graphiti-core==0.24.1
+pydantic==2.11.5
+python-dotenv==1.0.1

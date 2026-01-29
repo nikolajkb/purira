@@ -1,0 +1,96 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.0.6 Chrome/138.0.7204.100 Electron/37.2.3 Safari/537.36" version="28.0.6">
+  <diagram name="Side-1" id="aqcXT_mQCqVQG2TPy2Hm">
+    <mxGraphModel dx="453" dy="2083" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="D7Hj3_SYwXGO31i44S1E-2" value="Purira client" style="swimlane;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="920" y="180" width="220" height="350" as="geometry" />
+        </mxCell>
+        <mxCell id="D7Hj3_SYwXGO31i44S1E-41" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="D7Hj3_SYwXGO31i44S1E-2" source="D7Hj3_SYwXGO31i44S1E-7" target="D7Hj3_SYwXGO31i44S1E-11" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D7Hj3_SYwXGO31i44S1E-7" value="Svelte front-end" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="D7Hj3_SYwXGO31i44S1E-2" vertex="1">
+          <mxGeometry x="45" y="60" width="140" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="D7Hj3_SYwXGO31i44S1E-8" value="UI for Purira including message history and an avatar" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" parent="D7Hj3_SYwXGO31i44S1E-7" vertex="1">
+          <mxGeometry y="30" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="D7Hj3_SYwXGO31i44S1E-11" value="Local rust backend" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="D7Hj3_SYwXGO31i44S1E-2" vertex="1">
+          <mxGeometry x="45" y="230" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="D7Hj3_SYwXGO31i44S1E-12" value="System IO. Reading/writing files" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" parent="D7Hj3_SYwXGO31i44S1E-11" vertex="1">
+          <mxGeometry y="30" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="D7Hj3_SYwXGO31i44S1E-3" value="Purira server" style="swimlane;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1200" y="180" width="440" height="350" as="geometry" />
+        </mxCell>
+        <mxCell id="D7Hj3_SYwXGO31i44S1E-43" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" parent="D7Hj3_SYwXGO31i44S1E-3" source="D7Hj3_SYwXGO31i44S1E-15" target="D7Hj3_SYwXGO31i44S1E-31" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D7Hj3_SYwXGO31i44S1E-48" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="D7Hj3_SYwXGO31i44S1E-3" source="D7Hj3_SYwXGO31i44S1E-15" target="D7Hj3_SYwXGO31i44S1E-46" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D7Hj3_SYwXGO31i44S1E-15" value="Purira API" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="D7Hj3_SYwXGO31i44S1E-3" vertex="1">
+          <mxGeometry x="39" y="60" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="D7Hj3_SYwXGO31i44S1E-16" value="The main server-side API for purira" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" parent="D7Hj3_SYwXGO31i44S1E-15" vertex="1">
+          <mxGeometry y="30" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="D7Hj3_SYwXGO31i44S1E-31" value="Graphiti" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="D7Hj3_SYwXGO31i44S1E-3" vertex="1">
+          <mxGeometry x="267" y="60" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="D7Hj3_SYwXGO31i44S1E-32" value="Memory system" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" parent="D7Hj3_SYwXGO31i44S1E-31" vertex="1">
+          <mxGeometry y="30" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="D7Hj3_SYwXGO31i44S1E-28" value="Neo4j" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="D7Hj3_SYwXGO31i44S1E-3" vertex="1">
+          <mxGeometry x="267" y="190" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="D7Hj3_SYwXGO31i44S1E-29" value="Graph database for memory" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" parent="D7Hj3_SYwXGO31i44S1E-28" vertex="1">
+          <mxGeometry y="30" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="D7Hj3_SYwXGO31i44S1E-46" value="Message DB" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="D7Hj3_SYwXGO31i44S1E-3" vertex="1">
+          <mxGeometry x="39" y="190" width="140" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="D7Hj3_SYwXGO31i44S1E-47" value="SQLite database containing messages sent between the user and Purira" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" parent="D7Hj3_SYwXGO31i44S1E-46" vertex="1">
+          <mxGeometry y="30" width="140" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="KBsnqWpNuegCQyW_Jbjs-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.503;entryY=1.014;entryDx=0;entryDy=0;entryPerimeter=0;startArrow=classic;startFill=1;endArrow=none;endFill=0;" edge="1" parent="D7Hj3_SYwXGO31i44S1E-3" source="D7Hj3_SYwXGO31i44S1E-28" target="D7Hj3_SYwXGO31i44S1E-32">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="D7Hj3_SYwXGO31i44S1E-22" value="OpenAI" style="swimlane;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="1200" y="-20" width="440" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="D7Hj3_SYwXGO31i44S1E-19" value="/responses API" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="D7Hj3_SYwXGO31i44S1E-22" vertex="1">
+          <mxGeometry x="39" y="41" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="D7Hj3_SYwXGO31i44S1E-20" value="Generate responses based on the conversation history" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" parent="D7Hj3_SYwXGO31i44S1E-19" vertex="1">
+          <mxGeometry y="30" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="KBsnqWpNuegCQyW_Jbjs-4" value="/embeddings API" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="D7Hj3_SYwXGO31i44S1E-22">
+          <mxGeometry x="260" y="40" width="140" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="KBsnqWpNuegCQyW_Jbjs-5" value="Convert text to embeddings. Used by Graphiti to provide semantic search" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="KBsnqWpNuegCQyW_Jbjs-4">
+          <mxGeometry y="30" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="KBsnqWpNuegCQyW_Jbjs-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1.002;exitY=0.161;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;exitPerimeter=0;" edge="1" parent="1" source="D7Hj3_SYwXGO31i44S1E-7" target="D7Hj3_SYwXGO31i44S1E-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KBsnqWpNuegCQyW_Jbjs-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.498;entryY=1.008;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="D7Hj3_SYwXGO31i44S1E-15" target="D7Hj3_SYwXGO31i44S1E-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KBsnqWpNuegCQyW_Jbjs-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.548;entryY=1.014;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="D7Hj3_SYwXGO31i44S1E-31" target="KBsnqWpNuegCQyW_Jbjs-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KBsnqWpNuegCQyW_Jbjs-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.698;entryY=0.982;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="D7Hj3_SYwXGO31i44S1E-31" target="D7Hj3_SYwXGO31i44S1E-20">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1537" y="150" />
+              <mxPoint x="1337" y="150" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
