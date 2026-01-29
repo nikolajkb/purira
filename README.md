@@ -13,6 +13,9 @@ The front-end desktop app can be found *TODO*.
 - Summarization of messages.
 - Responding with different moods.
 
+## Architecture
+<img width="722" height="552" alt="architecture" src="https://github.com/user-attachments/assets/1eb440d2-9e40-4ba7-912b-6570211ee5c0" />
+
 ## Setup
 **Prerequisites**
 - Docker and Docker Compose (for containerized deployment)
