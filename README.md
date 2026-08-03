@@ -1,7 +1,7 @@
 # Purira 
 Purira is an AI chat companion.
 This repository contains the back-end server components for Purira. 
-The front-end desktop app can be found *TODO*.
+The front-end desktop app can be found at https://github.com/nikolajkb/purira_client*.
 
 ## Features
 - Responding to messages sent by the user.
